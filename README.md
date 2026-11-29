@@ -16,5 +16,4 @@
 <div align="left">
   <img src="https://img.shields.io/badge/Discord-Lukiex-5865f2?style=flat-square&logo=discord&logoColor=white"/>
   <a href="https://www.youtube.com/@lukiex22"><img src="https://img.shields.io/badge/Youtube-Lukiex22-ff0000?style=flat-square&logo=youtube&logoColor=white"/></a>
-
 </div>
