@@ -1,4 +1,4 @@
-<h1> (//_-) </h1>
+<h3> (//_-) </h3>
 <h4>Languages</h4>
 <div align="left">
   <img src="https://img.shields.io/badge/C++-004482?style=flat-square&logo=cplusplus&logoColor=white"/>
