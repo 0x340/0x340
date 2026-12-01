@@ -1,6 +1,6 @@
 <h1> (//_-) </h1>
 
-<h3>Languages</h3>
+<h4>Languages</h4>
 <div align="left">
   <img src="https://img.shields.io/badge/C++-004482?style=flat-square&logo=cplusplus&logoColor=white"/>
   <img src="https://img.shields.io/badge/C-03599c?style=flat-square&logo=c&logoColor=white"/>
@@ -12,7 +12,7 @@
 
 </div>
 
-<h3>Socials</h3>
+<h4>Socials</h4>
 <div align="left">
   <img src="https://img.shields.io/badge/Discord-Lukiex-5865f2?style=flat-square&logo=discord&logoColor=white"/>
   <a href="https://www.youtube.com/@lukiex22"><img src="https://img.shields.io/badge/Youtube-Lukiex22-ff0000?style=flat-square&logo=youtube&logoColor=white"/></a>
