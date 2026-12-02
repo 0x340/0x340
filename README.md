@@ -1,6 +1,7 @@
-<h1> (//_-) </h1>
-<p>Languages</p>
+<h3> (//_-) </h3>
+
 <div align="left">
+  Languages<br/>
   <img src="https://img.shields.io/badge/C++-004482?style=flat-square&logo=cplusplus&logoColor=white"/>
   <img src="https://img.shields.io/badge/C-03599c?style=flat-square&logo=c&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white"/>
@@ -10,8 +11,10 @@
   <img src="https://img.shields.io/badge/Css-663399?style=flat-square&logo=css&logoColor=white"/>
 </div>
 
-<p>Socials</p>
+<br/>
+
 <div align="left">
+  Socials<br/>
   <img src="https://img.shields.io/badge/Discord-Lukiex-5865f2?style=flat-square&logo=discord&logoColor=white"/>
   <a href="https://www.youtube.com/@lukiex22"><img src="https://img.shields.io/badge/Youtube-Lukiex22-ff0000?style=flat-square&logo=youtube&logoColor=white"/></a>
 </div>
