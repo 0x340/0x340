@@ -1,5 +1,5 @@
 <h3> (//_-) </h3>
-<h4>Languages</h4>
+<p>Languages</p>
 <div align="left">
   <img src="https://img.shields.io/badge/C++-004482?style=flat-square&logo=cplusplus&logoColor=white"/>
   <img src="https://img.shields.io/badge/C-03599c?style=flat-square&logo=c&logoColor=white"/>
@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Html-e34f26?style=flat-square&logo=html5&logoColor=white"/>
   <img src="https://img.shields.io/badge/Css-663399?style=flat-square&logo=css&logoColor=white"/>
 </div>
-<h4>Socials</h4>
+<p>Socials</p>
 <div align="left">
   <img src="https://img.shields.io/badge/Discord-Lukiex-5865f2?style=flat-square&logo=discord&logoColor=white"/>
   <a href="https://www.youtube.com/@lukiex22"><img src="https://img.shields.io/badge/Youtube-Lukiex22-ff0000?style=flat-square&logo=youtube&logoColor=white"/></a>
