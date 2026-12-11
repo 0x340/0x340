@@ -24,5 +24,5 @@
 <div align="left">
   Miscellaneous<br/>
   <img src="https://komarev.com/ghpvc/?username=0x340&label=Profile%20Views&color=7C7D90&style=flat-square" alt="Profile Views" />
-  <img src="https://github-readme-stats.vercel.app/api?username=0x340&show_icons=true&hide=commits,prs,issues,contribs&hide_rank=true&custom_title=Total%20Stars&theme=transparent&text_color=7C7D90&icon_color=7C7D90&border_color=7C7D90&title_color=7C7D90" alt="Total Stars" />
+  <img src="https://img.shields.io/github/stars/0x340?style=flat-square&color=7C7D90&logo=github&logoColor=white&label=Total%20Stars" alt="Total Stars" />
 </div>
